@@ -65,6 +65,7 @@ details > *:not(summary) { margin-top: 10px; }
 }
 .button:hover { text-decoration: none; opacity: 0.9; }
 footer { margin-top: 64px; text-align: center; font-size: 14px; color: var(--muted); }
+footer .legal { margin: 10px auto 0; max-width: 560px; font-size: 12px; line-height: 1.5; }
 @media (max-width: 600px) {
   .cards { grid-template-columns: 1fr; }
   h1 { font-size: 32px; }
