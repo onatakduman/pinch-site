@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinch — Mute your Mac's microphone in every app</title>
+<meta name="description" content="Pinch is a Mac menu bar app that mutes your microphone in every app at once, from the menu bar, a keyboard shortcut or your AirPods.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<header>
+  <img src="icon.png" alt="Pinch app icon">
+  <h1>Pinch</h1>
+  <p class="lead">Mute your Mac's microphone in every app at once.</p>
+</header>
+
+<p>Pinch lives in your menu bar. One click, one keyboard shortcut or one press of your AirPods stem
+mutes the microphone itself, so Zoom, Google Meet, Microsoft Teams, Discord, Slack, FaceTime and
+every browser tab hear silence at the same time. The menu bar icon turns red while you are muted.</p>
+<p class="muted small">Requires macOS 14 Sonoma or later.</p>
+
+<h2>Free and Pro</h2>
+<div class="cards">
+  <div class="card">
+    <h3>Free</h3>
+    <ul>
+      <li>Mute and unmute from the menu bar</li>
+      <li>Keyboard shortcut (<kbd>⌃⌥M</kbd> by default)</li>
+      <li>Mutes every microphone: built-in, AirPods, USB and webcam</li>
+      <li>On-screen indicator and optional sounds</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Pinch Pro <span class="muted small">— one-time purchase</span></h3>
+    <ul>
+      <li>AirPods stem press in any call app</li>
+      <li>Push-to-talk</li>
+      <li><code>pinch://</code> links for Shortcuts, Raycast and Stream Deck</li>
+    </ul>
+  </div>
+</div>
+<p class="small muted" style="margin-top:14px">Try every Pro feature free for 7 days from the Pinch menu. When the trial ends,
+the Pro features turn off until you buy Pinch Pro; the free features keep working.</p>
+
+<h2>Help</h2>
+
+<details>
+  <summary>Where is Pinch after I open it?</summary>
+  <p>Pinch has no Dock icon. Look for the microphone icon in the menu bar at the top right of your
+  screen and click it to open the menu. If your menu bar is full, hold <kbd>⌘</kbd> and drag other
+  icons to make room.</p>
+</details>
+
+<details>
+  <summary>How do I mute and unmute?</summary>
+  <p>Click the menu bar icon and choose <b>Mute Microphone</b>, or press <kbd>⌃⌥M</kbd>. You can pick a
+  different shortcut, or none, under <b>Keyboard Shortcut</b> in the menu.</p>
+</details>
+
+<details>
+  <summary>Pressing my AirPods stem doesn't mute</summary>
+  <ul>
+    <li>The stem press is a Pinch Pro feature. Start the free trial or buy Pro from the menu.</li>
+    <li>It works with AirPods models that support press to mute, while a call app is using the
+    AirPods as its microphone. Check that the call app's microphone is set to your AirPods.</li>
+    <li>The first time, macOS asks whether Pinch may use the microphone. Pinch needs this to hear
+    the stem press; it never records audio. You can turn it on later in System Settings › Privacy
+    &amp; Security › Microphone.</li>
+    <li>FaceTime and Microsoft Teams handle the stem press themselves, so Pinch leaves it to them.</li>
+    <li>The <b>AirPods:</b> line in the Pinch menu tells you what Pinch currently sees.</li>
+  </ul>
+</details>
+
+<details>
+  <summary>How does push-to-talk work?</summary>
+  <p>Choose a key under <b>Push-to-Talk Key</b> in the menu (Pinch Pro). While you are muted, hold it
+  to talk; while you are unmuted, hold it to mute. Right <kbd>⌘</kbd> and Right <kbd>⌥</kbd> need
+  Input Monitoring permission: System Settings › Privacy &amp; Security › Input Monitoring › Pinch.
+  Pinch only checks whether that key is held; it never reads what you type.
+  <kbd>⌃⌥Space</kbd> works without this permission.</p>
+</details>
+
+<details>
+  <summary>Can I control Pinch from Shortcuts or other apps?</summary>
+  <p>With Pinch Pro, open <code>pinch://mute</code>, <code>pinch://unmute</code> or
+  <code>pinch://toggle</code>, for example with the Open URLs action in Shortcuts, a Raycast quicklink,
+  a Stream Deck website action, or <code>open pinch://toggle</code> in Terminal.</p>
+</details>
+
+<details>
+  <summary>My microphone is silent even though Pinch shows it on</summary>
+  <p>Open the Pinch menu and look under <b>Microphones</b>: it lists each microphone and its state.
+  Choose <b>Mute Microphone</b> and then <b>Unmute Microphone</b> once to reset them all. Also check
+  System Settings › Sound › Input and the microphone setting inside your call app.</p>
+</details>
+
+<details>
+  <summary>Will my microphone stay muted if Pinch quits?</summary>
+  <p>Yes. If Pinch is updated or restarts while you are muted, your microphone stays muted, so a call
+  never hears you by surprise. To quit and turn the microphone back on, choose <b>Quit Pinch (turns
+  the mic back on)</b> from the menu. Before you delete Pinch, unmute or use that menu item; if you
+  already deleted it while muted, raise the input volume in System Settings › Sound › Input.</p>
+</details>
+
+<details>
+  <summary>I bought Pinch Pro on another Mac</summary>
+  <p>Sign in to the App Store with the same Apple Account, then choose <b>Restore Purchases</b> in the
+  Pinch menu.</p>
+</details>
+
+<details>
+  <summary>How do I get a refund?</summary>
+  <p>Purchases are handled by Apple. Request a refund at
+  <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+</details>
+
+<h2>Contact</h2>
+<p>Found a bug or have a question or an idea? Open an issue on GitHub and I'll get back to you.
+Issues are public, so please leave out personal details.</p>
+<p><a class="button" href="https://github.com/onatakduman/pinch-site/issues/new">Contact support</a></p>
+
+<footer>© 2026 Onat Akduman · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
