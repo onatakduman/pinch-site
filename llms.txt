@@ -1,0 +1,17 @@
+# Pinch
+
+> Pinch is a macOS menu bar app (macOS 14 Sonoma or later) that mutes the Mac's microphone in every app at once. It mutes the microphone devices themselves at the Core Audio level, so Zoom, Google Meet, Microsoft Teams, Discord, Slack, FaceTime and browser tabs all hear silence. Made by Onat Akduman. Distributed on the Mac App Store.
+
+## Facts
+- Free: mute/unmute from the menu bar or a global keyboard shortcut (Control-Option-M by default); mutes every microphone (built-in, AirPods, USB, webcam); re-mutes a microphone if an app turns it back on; red menu bar icon and an on-screen indicator while muted.
+- Pinch Pro, a one-time in-app purchase (USD 2.99, no subscription) with a 7-day free trial: press the AirPods stem to mute or unmute in any call app (macOS only sends the press to apps that support it, such as FaceTime; Pinch makes it work everywhere); push-to-talk with Right Command, Right Option or Control-Option-Space; automation links pinch://mute, pinch://unmute and pinch://toggle for Shortcuts, Raycast and Stream Deck.
+- Privacy: collects no data, no accounts, no analytics, no network connections of its own; never records audio.
+- If Pinch restarts or updates while muted, the microphone stays muted. "Quit Pinch (turns the mic back on)" in the menu quits and unmutes.
+- Support: GitHub issues at https://github.com/onatakduman/pinch-site/issues
+
+## Pages
+- [Pinch home and help (English)](https://onatakduman.github.io/pinch-site/): features, Free vs Pro, FAQ
+- [How to mute your microphone in every app on a Mac](https://onatakduman.github.io/pinch-site/mute-microphone-mac.html): the built-in options (per-app buttons, input volume, a Shortcut) compared with Pinch
+- [Privacy Policy](https://onatakduman.github.io/pinch-site/privacy.html)
+- [Pinch (Türkçe)](https://onatakduman.github.io/pinch-site/tr/): Türkçe tanıtım ve yardım
+- [Mac'te mikrofon tüm uygulamalarda nasıl kapatılır](https://onatakduman.github.io/pinch-site/tr/mac-mikrofon-kapatma.html)

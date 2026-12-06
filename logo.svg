@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -74 502 248" role="img" aria-label="Pinch">
+  <title>Pinch</title>
+  <g fill="none" stroke="#1d1d1f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- p -->
+    <path d="M11 11 V150"/>
+    <circle cx="50" cy="50" r="39"/>
+    <!-- i -->
+    <path d="M129 11 V89"/>
+    <!-- n -->
+    <path d="M169 89 V50 A39 39 0 0 1 247 50 V89"/>
+    <!-- c -->
+    <path d="M348.6 22.4 A39 39 0 1 0 348.6 77.6"/>
+    <!-- h -->
+    <path d="M384 -50 V89 M384 50 A39 39 0 0 1 462 50 V89"/>
+  </g>
+  <!-- the dot of the i is the mute light -->
+  <circle cx="129" cy="-31" r="14" fill="#ff3b30"/>
+</svg>

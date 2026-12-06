@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac'te mikrofon tüm uygulamalarda nasıl kapatılır? (2026)</title>
+<meta name="description" content="macOS'ta mikrofonu tüm uygulamalar için kapatan tek bir düğme yok. Dört yol: uygulamanın kendi düğmesi, giriş düzeyi, Kestirme ya da Pinch gibi bir menü çubuğu uygulaması; hangisi ne zaman işe yaramaz.">
+<link rel="canonical" href="https://onatakduman.github.io/pinch-site/tr/mac-mikrofon-kapatma.html">
+<link rel="alternate" hreflang="en" href="https://onatakduman.github.io/pinch-site/mute-microphone-mac.html">
+<link rel="alternate" hreflang="tr" href="https://onatakduman.github.io/pinch-site/tr/mac-mikrofon-kapatma.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac'te mikrofon tüm uygulamalarda nasıl kapatılır?">
+<meta property="og:description" content="Uygulama düğmesi, giriş düzeyi, Kestirme ya da menü çubuğu uygulaması: hangisi işe yarar, hangisi ne zaman yaramaz.">
+<meta property="og:url" content="https://onatakduman.github.io/pinch-site/tr/mac-mikrofon-kapatma.html">
+<meta property="og:image" content="https://onatakduman.github.io/pinch-site/og-image-tr.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Mac'te mikrofon tüm uygulamalarda nasıl kapatılır",
+  "inLanguage": "tr",
+  "step": [
+    {"@type": "HowToStep", "name": "Görüşme uygulamasının kendi düğmesi", "text": "Her görüşme uygulamasının kendi sessize alma düğmesi ve kısayolu vardır, ama yalnızca o uygulamayı susturur."},
+    {"@type": "HowToStep", "name": "Giriş düzeyini kıs", "text": "Sistem Ayarları › Ses › Giriş'i açın, mikrofonu seçin ve Giriş düzeyi kaydırıcısını sola çekin. Bazı mikrofonların ayarlanabilir düzeyi yoktur; bazı uygulamalar düzeyi kendiliğinden yükseltir."},
+    {"@type": "HowToStep", "name": "Kestirme oluştur", "text": "İçinde 'set volume input volume 0' yazan bir AppleScript Çalıştır eylemiyle Kestirme oluşturun. Yalnızca o anki varsayılan mikrofonu etkiler."},
+    {"@type": "HowToStep", "name": "Menü çubuğu uygulaması kullan", "text": "Pinch gibi bir menü çubuğu uygulaması tüm mikrofonları Core Audio düzeyinde tek tıkla ya da kısayolla susturur ve bir uygulama açmaya çalışırsa yeniden susturur."}
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+<nav><a href="./">Pinch</a><a href="mac-mikrofon-kapatma.html">Mac'te mikrofon nasıl kapatılır</a><a href="privacy.html">Gizlilik Politikası</a><a href="../mute-microphone-mac.html" hreflang="en" lang="en">English</a></nav>
+
+<article>
+<h1>Mac'te mikrofon tüm uygulamalarda nasıl kapatılır?</h1>
+<p class="muted">Aralık 2026 · macOS 14 Sonoma ve sonrası</p>
+
+<p><b>Kısa cevap:</b> macOS'ta mikrofonu tüm uygulamalar için kapatan tek bir düğme yok. Her görüşme
+uygulamasında ayrı ayrı sessize alabilir, Sistem Ayarları'ndan giriş düzeyini kısabilir, bir Kestirme
+çalıştırabilir ya da mikrofonun kendisini susturan <a href="./">Pinch</a> gibi bir menü çubuğu uygulaması
+kullanabilirsin; o zaman tüm uygulamalar aynı anda sessizlik duyar.</p>
+
+<h2>1. Görüşme uygulamasının kendi düğmesi</h2>
+<p>Zoom, Google Meet, Microsoft Teams, Discord ve Slack'in her birinin kendi sessize alma düğmesi ve
+kısayolu var. İşe yarar ama yalnızca o uygulamada: ikinci bir uygulamadan ya da tarayıcı sekmesinden
+katılırsan ya da uygulama katılmadan önce bir önizleme ekranı gösterirse mikrofonun yine açıktır. Her
+uygulamanın kısayolu da farklıdır.</p>
+
+<h2>2. Giriş düzeyini sıfıra çek</h2>
+<ol>
+  <li><b>Sistem Ayarları › Ses › Giriş</b>'i aç.</li>
+  <li>Mikrofonunu seç.</li>
+  <li><b>Giriş düzeyi</b> kaydırıcısını sonuna kadar sola çek.</li>
+</ol>
+<p>Bu tüm uygulamaları etkiler; ama birçok mikrofonun (Bluetooth kulaklıkların çoğu ve birçok USB
+mikrofon) ayarlanabilir giriş düzeyi yoktur, kaydırıcı işe yaramaz. Mikrofon kazancını otomatik ayarlayan
+uygulamalar görüşmenin ortasında düzeyi yeniden yükseltebilir; geri almak için eski düzeyi de hatırlaman
+gerekir.</p>
+
+<h2>3. Kestirme ya da AppleScript</h2>
+<p>İçinde <code>set volume input volume 0</code> yazan bir <b>AppleScript Çalıştır</b> eylemiyle bir Kestirme,
+sesi açmak için <code>set volume input volume 75</code> ile ikinci bir Kestirme oluştur ve ikisine de
+Kestirmeler uygulamasından klavye kısayolu ata. Kaydırıcıyla aynı sınırları var ve yalnızca o anki
+varsayılan mikrofonu değiştirir; AirPods'unu ya da webcam mikrofonunu değil.</p>
+
+<h2>4. Menü çubuğu uygulaması</h2>
+<p><a href="./">Pinch</a> menü çubuğunda yaşar ve tüm mikrofonları (dahili, AirPods, USB ve webcam) Core
+Audio düzeyinde, cihazın donanım susturması varsa onunla susturur. Mikrofonun kendisi sustuğu için
+sonradan açtıkların dahil tüm uygulamalar sessizlik duyar. Bir uygulama mikrofonu açmaya çalışırsa Pinch
+yeniden susturur; ses kapalıyken menü çubuğundaki simge kırmızı olur.</p>
+<ul>
+  <li>Menü çubuğundaki simgeye tıkla ya da <kbd>⌃⌥M</kbd>'ye bas (başka bir kısayol da seçebilirsin).</li>
+  <li>Pinch Pro ile AirPods sapına basarak, yalnızca bunu destekleyenlerde değil her görüşme uygulamasında
+  sesi kapatıp aç.</li>
+  <li>Bas-konuş: ses kapalıyken konuşmak için Sağ <kbd>⌘</kbd>, Sağ <kbd>⌥</kbd> ya da <kbd>⌃⌥Space</kbd>'i basılı tut.</li>
+  <li><code>pinch://mute</code>, <code>pinch://unmute</code> ve <code>pinch://toggle</code> Kestirmeler, Raycast ve
+  Stream Deck'ten çalışır.</li>
+</ul>
+<p>Pinch ücretsizdir; AirPods sap basışı, bas-konuş ve otomasyon 7 günlük ücretsiz denemeli, tek seferlik
+bir Pro satın almasıdır. Hiçbir veri toplamaz.</p>
+
+<h2>Karşılaştırma</h2>
+<div style="overflow-x:auto">
+<table>
+  <tr><th></th><th>Uygulama düğmesi</th><th>Giriş düzeyi</th><th>Kestirme</th><th>Pinch</th></tr>
+  <tr><td>Tüm uygulamaları susturur</td><td>Hayır</td><td>Evet</td><td>Evet</td><td>Evet</td></tr>
+  <tr><td>Tüm mikrofonlar birden</td><td>—</td><td>Hayır</td><td>Hayır</td><td>Evet</td></tr>
+  <tr><td>Bluetooth / USB mikrofonlar</td><td>Evet</td><td>Çoğu zaman hayır</td><td>Çoğu zaman hayır</td><td>Evet</td></tr>
+  <tr><td>Bir uygulama değiştirse de kapalı kalır</td><td>—</td><td>Hayır</td><td>Hayır</td><td>Evet</td></tr>
+  <tr><td>Tek bir genel kısayol</td><td>Hayır</td><td>Hayır</td><td>Evet</td><td>Evet</td></tr>
+  <tr><td>Her uygulamada AirPods sap basışı</td><td>Bazı uygulamalar</td><td>Hayır</td><td>Hayır</td><td>Evet (Pro)</td></tr>
+  <tr><td>Bas-konuş</td><td>Bazı uygulamalar</td><td>Hayır</td><td>Hayır</td><td>Evet (Pro)</td></tr>
+</table>
+</div>
+
+<h2>AirPods sapına basmak Mac'te mikrofonu kapatır mı?</h2>
+<p>macOS 14 Sonoma'dan beri AirPods sapına basmak mikrofonu yalnızca bunu destekleyen uygulamalarda
+(ör. FaceTime) kapatıp açar. Diğer uygulamalarda hiçbir şey olmaz. Pinch Pro, bir görüşme uygulaması
+AirPods mikrofonunu kullanırken basışı yakalar ve mikrofonu tüm uygulamalar için susturur.</p>
+</article>
+
+<footer>© 2026 Onat Akduman · <a href="./">Pinch</a> · <a href="privacy.html">Gizlilik Politikası</a></footer>
+</main>
+</body>
+</html>

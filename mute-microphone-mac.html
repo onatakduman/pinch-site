@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to mute your microphone in every app on a Mac (2026)</title>
+<meta name="description" content="macOS has no single button that mutes the microphone for every app. Here are the four ways to do it — per-app buttons, input volume, a Shortcut, or a menu bar app like Pinch — and when each one fails.">
+<link rel="canonical" href="https://onatakduman.github.io/pinch-site/mute-microphone-mac.html">
+<link rel="alternate" hreflang="en" href="https://onatakduman.github.io/pinch-site/mute-microphone-mac.html">
+<link rel="alternate" hreflang="tr" href="https://onatakduman.github.io/pinch-site/tr/mac-mikrofon-kapatma.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to mute your microphone in every app on a Mac">
+<meta property="og:description" content="Per-app buttons, input volume, a Shortcut or a menu bar app: what works, and when each one fails.">
+<meta property="og:url" content="https://onatakduman.github.io/pinch-site/mute-microphone-mac.html">
+<meta property="og:image" content="https://onatakduman.github.io/pinch-site/og-image-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to mute your microphone in every app on a Mac",
+  "description": "Mute the Mac microphone for all apps at once, so Zoom, Google Meet, Microsoft Teams, Discord, Slack and the browser all hear silence.",
+  "step": [
+    {"@type": "HowToStep", "name": "Use the call app's own mute button", "text": "Every call app has its own mute button and shortcut, but it only mutes that one app."},
+    {"@type": "HowToStep", "name": "Turn the input volume down", "text": "Open System Settings › Sound › Input, select the microphone and drag Input volume to the left. Some microphones have no adjustable volume, and some apps raise it again automatically."},
+    {"@type": "HowToStep", "name": "Make a Shortcut", "text": "Create a Shortcut with a Run AppleScript action containing: set volume input volume 0. It only affects the current default microphone."},
+    {"@type": "HowToStep", "name": "Use a menu bar app", "text": "A menu bar app such as Pinch mutes every microphone at the Core Audio level with one click or a keyboard shortcut, and keeps them muted if an app tries to turn them back on."}
+  ]
+}
+</script>
+</head>
+<body>
+<main>
+<nav><a href="./">Pinch</a><a href="mute-microphone-mac.html">How to mute your Mac</a><a href="privacy.html">Privacy Policy</a><a href="tr/mac-mikrofon-kapatma.html" hreflang="tr" lang="tr">Türkçe</a></nav>
+
+<article>
+<h1>How to mute your microphone in every app on a Mac</h1>
+<p class="muted">Updated December 2026 · macOS 14 Sonoma and later</p>
+
+<p><b>Short answer:</b> macOS has no single switch that mutes the microphone for every app. You can
+mute inside each call app, turn the input volume down in System Settings, run a Shortcut, or use a
+menu bar app such as <a href="./">Pinch</a> that mutes the microphone itself, so every app hears
+silence at once.</p>
+
+<h2>1. The call app's mute button</h2>
+<p>Zoom, Google Meet, Microsoft Teams, Discord and Slack each have their own mute button and shortcut.
+It works, but only for that app: if you join from a second app or a browser tab, or the app shows a
+pre-join screen, your microphone is live again. Each app also uses a different shortcut.</p>
+
+<h2>2. Turn the input volume to zero</h2>
+<ol>
+  <li>Open <b>System Settings › Sound › Input</b>.</li>
+  <li>Select your microphone.</li>
+  <li>Drag <b>Input volume</b> all the way to the left.</li>
+</ol>
+<p>This affects every app, but many microphones (most Bluetooth headsets and many USB microphones) have
+no adjustable input volume, so the slider does nothing. Apps with automatic microphone gain can also
+raise the volume again in the middle of a call, and you have to remember the old level to undo it.</p>
+
+<h2>3. A Shortcut or AppleScript</h2>
+<p>Create a Shortcut with a <b>Run AppleScript</b> action containing <code>set volume input volume 0</code>,
+and a second one with <code>set volume input volume 75</code> to unmute. Assign keyboard shortcuts to both
+in the Shortcuts app. It has the same limits as the slider, and it only changes the current default
+microphone, not your AirPods or webcam microphone.</p>
+
+<h2>4. A menu bar mute app</h2>
+<p><a href="./">Pinch</a> lives in the menu bar and mutes every microphone — built-in, AirPods, USB and
+webcam — at the Core Audio level, using the device's hardware mute where it has one. Because the
+microphone itself is muted, every app hears silence, including ones you open later. If an app tries
+to unmute a microphone, Pinch mutes it again; the menu bar icon turns red while you are muted.</p>
+<ul>
+  <li>Click the menu bar icon or press <kbd>⌃⌥M</kbd> (you can choose another shortcut).</li>
+  <li>With Pinch Pro, press the stem of your AirPods to mute or unmute in any call app, not only the
+  apps that support it themselves.</li>
+  <li>Push-to-talk: hold Right <kbd>⌘</kbd>, Right <kbd>⌥</kbd> or <kbd>⌃⌥Space</kbd> to talk while muted.</li>
+  <li><code>pinch://mute</code>, <code>pinch://unmute</code> and <code>pinch://toggle</code> work from
+  Shortcuts, Raycast and Stream Deck.</li>
+</ul>
+<p>Pinch is free; AirPods stem press, push-to-talk and automation are a one-time Pro purchase with a
+7-day free trial. It collects no data.</p>
+
+<h2>Comparison</h2>
+<div style="overflow-x:auto">
+<table>
+  <tr><th></th><th>Call app button</th><th>Input volume</th><th>Shortcut</th><th>Pinch</th></tr>
+  <tr><td>Mutes every app</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+  <tr><td>Every microphone at once</td><td>—</td><td>No</td><td>No</td><td>Yes</td></tr>
+  <tr><td>Bluetooth / USB microphones</td><td>Yes</td><td>Often not</td><td>Often not</td><td>Yes</td></tr>
+  <tr><td>Stays muted if an app changes it</td><td>—</td><td>No</td><td>No</td><td>Yes</td></tr>
+  <tr><td>One global shortcut</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+  <tr><td>AirPods stem press in any app</td><td>Some apps</td><td>No</td><td>No</td><td>Yes (Pro)</td></tr>
+  <tr><td>Push-to-talk</td><td>Some apps</td><td>No</td><td>No</td><td>Yes (Pro)</td></tr>
+</table>
+</div>
+
+<h2>Does pressing the AirPods stem mute my Mac?</h2>
+<p>Since macOS 14 Sonoma, pressing the AirPods stem mutes and unmutes the microphone only in apps that
+support it, such as FaceTime. In other apps nothing happens. Pinch Pro listens for the press while a
+call app uses your AirPods microphone and mutes the microphone for every app.</p>
+</article>
+
+<footer>© 2026 Onat Akduman · <a href="./">Pinch</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
